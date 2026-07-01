@@ -1,0 +1,19 @@
+##fileformat=VCFv4.2
+##fileDate=20260701
+##source=variant-druggability-pipeline
+##reference=GRCh38
+##FILTER=<ID=PASS,Description="All filters passed">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total Depth">
+##INFO=<ID=AF,Number=A,Type=Float,Description="Allele Frequency">
+##contig=<ID=chr1,length=248956422>
+##contig=<ID=chr7,length=159345973>
+##contig=<ID=chr11,length=135086622>
+##contig=<ID=chr12,length=133275309>
+##contig=<ID=chr17,length=83257441>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr1	11796321	rs1801133	G	A	100	PASS	DP=50;AF=0.5
+chr7	55191822	rs121434568	T	G	100	PASS	DP=60;AF=0.45
+chr7	140753336	rs113488022	A	T	100	PASS	DP=45;AF=0.3
+chr11	5227002	rs334	T	A	100	PASS	DP=70;AF=0.15
+chr12	25245351	rs121913529	G	A	100	PASS	DP=55;AF=0.4
+chr17	7673802	rs28934578	C	T	100	PASS	DP=80;AF=0.6
